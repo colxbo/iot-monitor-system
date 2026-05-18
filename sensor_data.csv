@@ -1070,3 +1070,49 @@ Timestamp,Temperature,Humidity,Status
 2026-05-18 17:15:04,29,87,✅ Temperatura normal
 2026-05-18 17:15:07,33,36,✅ Temperatura normal
 2026-05-18 17:15:10,22,49,✅ Temperatura normal
+2026-05-18 17:15:13,35,30,✅ Temperatura normal
+2026-05-18 17:15:16,27,83,✅ Temperatura normal
+2026-05-18 17:15:19,40,50,⚠️ ALERTA: Temperatura alta
+2026-05-18 17:15:22,29,87,✅ Temperatura normal
+2026-05-18 17:15:25,23,33,✅ Temperatura normal
+2026-05-18 17:15:28,30,65,✅ Temperatura normal
+2026-05-18 17:15:31,40,52,⚠️ ALERTA: Temperatura alta
+2026-05-18 17:15:34,30,35,✅ Temperatura normal
+2026-05-18 17:15:37,40,70,⚠️ ALERTA: Temperatura alta
+2026-05-18 17:15:40,26,50,✅ Temperatura normal
+2026-05-18 17:15:43,35,34,✅ Temperatura normal
+2026-05-18 17:15:46,29,80,✅ Temperatura normal
+2026-05-18 17:15:49,23,68,✅ Temperatura normal
+2026-05-18 17:15:52,30,51,✅ Temperatura normal
+2026-05-18 17:15:55,22,31,✅ Temperatura normal
+2026-05-18 17:15:58,24,86,✅ Temperatura normal
+2026-05-18 17:16:01,23,50,✅ Temperatura normal
+2026-05-18 17:16:04,35,74,✅ Temperatura normal
+2026-05-18 17:16:07,31,64,✅ Temperatura normal
+2026-05-18 17:16:10,32,53,✅ Temperatura normal
+2026-05-18 17:16:13,29,77,✅ Temperatura normal
+2026-05-18 17:16:16,30,55,✅ Temperatura normal
+2026-05-18 17:16:19,32,51,✅ Temperatura normal
+2026-05-18 17:16:22,24,32,✅ Temperatura normal
+2026-05-18 17:16:25,22,82,✅ Temperatura normal
+2026-05-18 17:16:28,34,86,✅ Temperatura normal
+2026-05-18 17:16:31,26,36,✅ Temperatura normal
+2026-05-18 17:16:34,23,51,✅ Temperatura normal
+2026-05-18 17:16:37,20,34,✅ Temperatura normal
+2026-05-18 17:16:40,28,83,✅ Temperatura normal
+2026-05-18 17:16:43,35,67,✅ Temperatura normal
+2026-05-18 17:16:47,25,79,✅ Temperatura normal
+2026-05-18 17:16:50,37,84,⚠️ ALERTA: Temperatura alta
+2026-05-18 17:16:53,40,33,⚠️ ALERTA: Temperatura alta
+2026-05-18 17:16:56,34,71,✅ Temperatura normal
+2026-05-18 17:16:59,39,32,⚠️ ALERTA: Temperatura alta
+2026-05-18 17:17:02,22,45,✅ Temperatura normal
+2026-05-18 17:17:05,26,42,✅ Temperatura normal
+2026-05-18 17:17:08,29,83,✅ Temperatura normal
+2026-05-18 17:17:11,33,60,✅ Temperatura normal
+2026-05-18 17:17:14,28,57,✅ Temperatura normal
+2026-05-18 17:17:17,33,64,✅ Temperatura normal
+2026-05-18 17:17:20,22,72,✅ Temperatura normal
+2026-05-18 17:17:23,20,89,✅ Temperatura normal
+2026-05-18 17:17:26,25,31,✅ Temperatura normal
+2026-05-18 17:17:29,32,58,✅ Temperatura normal

@@ -1151,3 +1151,49 @@
 [2026-05-18 17:15:04] Temperature: 29°C | Humidity: 87% | ✅ Temperatura normal
 [2026-05-18 17:15:07] Temperature: 33°C | Humidity: 36% | ✅ Temperatura normal
 [2026-05-18 17:15:10] Temperature: 22°C | Humidity: 49% | ✅ Temperatura normal
+[2026-05-18 17:15:13] Temperature: 35°C | Humidity: 30% | ✅ Temperatura normal
+[2026-05-18 17:15:16] Temperature: 27°C | Humidity: 83% | ✅ Temperatura normal
+[2026-05-18 17:15:19] Temperature: 40°C | Humidity: 50% | ⚠️ ALERTA: Temperatura alta
+[2026-05-18 17:15:22] Temperature: 29°C | Humidity: 87% | ✅ Temperatura normal
+[2026-05-18 17:15:25] Temperature: 23°C | Humidity: 33% | ✅ Temperatura normal
+[2026-05-18 17:15:28] Temperature: 30°C | Humidity: 65% | ✅ Temperatura normal
+[2026-05-18 17:15:31] Temperature: 40°C | Humidity: 52% | ⚠️ ALERTA: Temperatura alta
+[2026-05-18 17:15:34] Temperature: 30°C | Humidity: 35% | ✅ Temperatura normal
+[2026-05-18 17:15:37] Temperature: 40°C | Humidity: 70% | ⚠️ ALERTA: Temperatura alta
+[2026-05-18 17:15:40] Temperature: 26°C | Humidity: 50% | ✅ Temperatura normal
+[2026-05-18 17:15:43] Temperature: 35°C | Humidity: 34% | ✅ Temperatura normal
+[2026-05-18 17:15:46] Temperature: 29°C | Humidity: 80% | ✅ Temperatura normal
+[2026-05-18 17:15:49] Temperature: 23°C | Humidity: 68% | ✅ Temperatura normal
+[2026-05-18 17:15:52] Temperature: 30°C | Humidity: 51% | ✅ Temperatura normal
+[2026-05-18 17:15:55] Temperature: 22°C | Humidity: 31% | ✅ Temperatura normal
+[2026-05-18 17:15:58] Temperature: 24°C | Humidity: 86% | ✅ Temperatura normal
+[2026-05-18 17:16:01] Temperature: 23°C | Humidity: 50% | ✅ Temperatura normal
+[2026-05-18 17:16:04] Temperature: 35°C | Humidity: 74% | ✅ Temperatura normal
+[2026-05-18 17:16:07] Temperature: 31°C | Humidity: 64% | ✅ Temperatura normal
+[2026-05-18 17:16:10] Temperature: 32°C | Humidity: 53% | ✅ Temperatura normal
+[2026-05-18 17:16:13] Temperature: 29°C | Humidity: 77% | ✅ Temperatura normal
+[2026-05-18 17:16:16] Temperature: 30°C | Humidity: 55% | ✅ Temperatura normal
+[2026-05-18 17:16:19] Temperature: 32°C | Humidity: 51% | ✅ Temperatura normal
+[2026-05-18 17:16:22] Temperature: 24°C | Humidity: 32% | ✅ Temperatura normal
+[2026-05-18 17:16:25] Temperature: 22°C | Humidity: 82% | ✅ Temperatura normal
+[2026-05-18 17:16:28] Temperature: 34°C | Humidity: 86% | ✅ Temperatura normal
+[2026-05-18 17:16:31] Temperature: 26°C | Humidity: 36% | ✅ Temperatura normal
+[2026-05-18 17:16:34] Temperature: 23°C | Humidity: 51% | ✅ Temperatura normal
+[2026-05-18 17:16:37] Temperature: 20°C | Humidity: 34% | ✅ Temperatura normal
+[2026-05-18 17:16:40] Temperature: 28°C | Humidity: 83% | ✅ Temperatura normal
+[2026-05-18 17:16:43] Temperature: 35°C | Humidity: 67% | ✅ Temperatura normal
+[2026-05-18 17:16:47] Temperature: 25°C | Humidity: 79% | ✅ Temperatura normal
+[2026-05-18 17:16:50] Temperature: 37°C | Humidity: 84% | ⚠️ ALERTA: Temperatura alta
+[2026-05-18 17:16:53] Temperature: 40°C | Humidity: 33% | ⚠️ ALERTA: Temperatura alta
+[2026-05-18 17:16:56] Temperature: 34°C | Humidity: 71% | ✅ Temperatura normal
+[2026-05-18 17:16:59] Temperature: 39°C | Humidity: 32% | ⚠️ ALERTA: Temperatura alta
+[2026-05-18 17:17:02] Temperature: 22°C | Humidity: 45% | ✅ Temperatura normal
+[2026-05-18 17:17:05] Temperature: 26°C | Humidity: 42% | ✅ Temperatura normal
+[2026-05-18 17:17:08] Temperature: 29°C | Humidity: 83% | ✅ Temperatura normal
+[2026-05-18 17:17:11] Temperature: 33°C | Humidity: 60% | ✅ Temperatura normal
+[2026-05-18 17:17:14] Temperature: 28°C | Humidity: 57% | ✅ Temperatura normal
+[2026-05-18 17:17:17] Temperature: 33°C | Humidity: 64% | ✅ Temperatura normal
+[2026-05-18 17:17:20] Temperature: 22°C | Humidity: 72% | ✅ Temperatura normal
+[2026-05-18 17:17:23] Temperature: 20°C | Humidity: 89% | ✅ Temperatura normal
+[2026-05-18 17:17:26] Temperature: 25°C | Humidity: 31% | ✅ Temperatura normal
+[2026-05-18 17:17:29] Temperature: 32°C | Humidity: 58% | ✅ Temperatura normal
